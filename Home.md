@@ -16,9 +16,11 @@
 > Install the addon again, load into the game and run the following command in chat:
 > ``/undocm``
 > This command will, in order of execution:
-> ```1. Revert all changes made by Combat Mode
+> ```
+> 1. Revert all changes made by Combat Mode
 > 2. Disable the addon
-> 3. Reload your UI to save the changes```
+> 3. Reload your UI to save the changes
+> ```
 > After the UI reload is finished, you can safely delete the addon.
 
 <img width="424" height="248" alt="image" src="https://github.com/user-attachments/assets/005f3af6-a2fd-4c02-accc-b41f4a5b4478" />
@@ -58,7 +60,7 @@
 
 
 ## **Examples of usage of the macro templates:**
-> *Note: you can find the template macros under *Esc > Macros*.
+> *Note: you can find the template macros under `Esc > Macros`.*
 > ### CM_PrioritizeTarget
 > This template is meant for interrupts, where you'll be either selecting a priority target before pulling or manually selecting one mid-pull and don't want *Reticle Targeting* to override it. Any spell macro'd like this will ignore the *Always Prioritize Target Under Reticle* option and be cast at your manually selected target:
 > ```
@@ -100,6 +102,6 @@
 > BUT what I can do is make a standalone plugin designed specifically for ConsolePort users that provides some of the functionality from Combat Mode, like the dynamic crosshair.
 > So here it is: 
 > 
-> ﻿:arrow_down:﻿ [ConsolePort Combat Mode Crosshair](https://www.curseforge.com/wow/addons/consoleport-combat-mode-crosshair)
+> ﻿[ConsolePort Combat Mode Crosshair](https://www.curseforge.com/wow/addons/consoleport-combat-mode-crosshair)
 > 
 > *Note: It requires ConsolePort to work. And don't use it in conjunction with Combat Mode.*
