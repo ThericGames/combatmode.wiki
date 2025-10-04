@@ -12,7 +12,6 @@
 
 
 ## **:question: I uninstalled the addon but now my camera/targeting is all weird. What do I do?**
-
 > Install the addon again, load into the game and run the following command in chat:
 > ``/undocm``
 > This command will, in order of execution:
@@ -22,9 +21,8 @@
 > 3. Reload your UI to save the changes
 > ```
 > After the UI reload is finished, you can safely delete the addon.
-
-<img width="424" height="248" alt="image" src="https://github.com/user-attachments/assets/005f3af6-a2fd-4c02-accc-b41f4a5b4478" />
-
+> 
+> <img width="424" height="248" alt="image" src="https://github.com/user-attachments/assets/005f3af6-a2fd-4c02-accc-b41f4a5b4478" />
 
 ## **:question: I'm having some trouble w/ interrupts. How do you prioritize specific mobs in a big pull when they're stacked?**
 
@@ -36,19 +34,19 @@
 > You can alleviate some of that by utilizing the  ``CM_PrioritizeTarget`` macro template Combat Mode adds to your macro list for your Interrupts. That macro will cast the spell at a manually selected target if it exists, otherwise at your mouseover target (even if *Always Prioritize Target Under Reticle* is enabled under CM's Reticle Targeting options). 
 > It should allow you to have more control when it comes to interrupts but it will still require you to manually select the priority unit, as when mobs are stacked on top of each other, there is no beating the precision of clicking on nameplates in that situation.
 > 
-> *Note: for a more in-depth explanation of how to best utilize each macro template, read this: https://discord.com/channels/771093687672897567/1280745455117926490/1283056162920468551*
-
-
-## **Examples of usage of the macro templates:**
+> <img width="443" height="532" alt="image" src="https://github.com/user-attachments/assets/e8ca7eea-7d7b-44e9-bfa8-1c2eb8752fff" />
+> 
+> ### **Examples of usage of the macro templates:**
 > *Note: you can find the template macros under `Esc > Macros`.*
-> ### CM_PrioritizeTarget
+> 
+> #### CM_PrioritizeTarget
 > This template is meant for interrupts, where you'll be either selecting a priority target before pulling or manually selecting one mid-pull and don't want *Reticle Targeting* to override it. Any spell macro'd like this will ignore the *Always Prioritize Target Under Reticle* option and be cast at your manually selected target:
 > ```
 > #showtooltip Pummel
 > /cleartarget [help][noharm][dead]
 > /cast [@target,harm,nodead][@mouseover,harm,nodead] Pummel
 > ```
-> ### CM_PrioritizeCursor
+> #### CM_PrioritizeCursor
 > Contrary to the ``CM_PrioritizeTarget`` template, this one will preserve the behavior of *Always Prioritize Target Under Reticle* but allow you to add more to the button press like another spell cast or trinket:
 > ```
 > #showtooltip Fiery Brand
@@ -57,7 +55,7 @@
 > /use 13
 > /use 14
 > ```
-> ### CM_PrioritizeCursorShift
+> #### CM_PrioritizeCursorShift
 > This template will behave similarly to the ``CM_PrioritizeCursor`` example above, except while you have the ``Shift`` modifier pressed it will allow you to cast a different spell (Shield Charge instead of Charge, in this case).
 > ```
 > #showtooltip [mod:shift] Shield Charge; Charge
@@ -66,14 +64,13 @@
 > /cast Avatar
 > /cast Blood Fury
 > ```
-> ###   CM_CastCursor
+> #### CM_CastCursor
 > This template allows you to automatically cast Area of Effect (green circle) spells like Heroic Leap at the crosshair location, skipping the AoE placement completely, unless you have ``Shift`` pressed while using the macro, in which case it will allow you to manually place the spell.
 > ```
 > #showtooltip Heroic Leap
 > /cleartarget [help][noharm][dead]
 > /cast [mod:shift] Heroic Leap; [@cursor] Heroic Leap
 > ```
-<img width="443" height="532" alt="image" src="https://github.com/user-attachments/assets/e8ca7eea-7d7b-44e9-bfa8-1c2eb8752fff" />
 
 
 ## **:question: Can I use Combat Mode with ConsolePort?**
