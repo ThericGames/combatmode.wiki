@@ -26,26 +26,6 @@
 <img width="424" height="248" alt="image" src="https://github.com/user-attachments/assets/005f3af6-a2fd-4c02-accc-b41f4a5b4478" />
 
 
-## **:question: I'd like to modify the addon to do X/Y/Z. Any tips on how to get started?**
-
-> You can start by cloning [Combat Mode's repo from GitHub](https://github.com/djsmithdev/combatmode). 
-> I made sure the code is well structured with relevant comments to help out anyone wanting to modify the addon.
-> It's already setup with proper linting rules for WoW's version of Lua and *Ketho's WoW API* extension, which should power your VSCode's intelliSense with autocompletion and links to Warcraft Wiki.
-> 
-> :technologist: And here are a few links that should be enough documentation to get you started:
-> 
-> [Lua - Getting Started](https://www.lua.org/pil/1.html)
-> [Create a WoW AddOn in 15 Minutes](https://warcraft.wiki.gg/index.php?title=Create_a_WoW_AddOn_in_15_Minutes)
-> [Ace3 AddOn Framework](https://www.wowace.com/projects/ace3/pages/getting-started)
-> [WoW API](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API)
-> [CVars](https://warcraft.wiki.gg/wiki/Console_variables)
-> [API Search](https://www.townlong-yak.com/framexml/live)
-> [Atlas Info](https://www.townlong-yak.com/framexml/live/Helix/AtlasInfo.lua#468)
-> [Interface ripped code](https://github.com/tomrus88/BlizzardInterfaceCode/tree/master/Interface/AddOns)
-> 
-> *Note: if you worked on an interesting feature and believe other users would benefit from it, feel free to open a Pull Request to our [repo on GitHub](https://github.com/djsmithdev/combatmode) and I'd be more than happy to bake it into the official version of Combat Mode.*
-
-
 ## **:question: I'm having some trouble w/ interrupts. How do you prioritize specific mobs in a big pull when they're stacked?**
 
 > Unfortunately, that is a limitation of how the ``Soft-targeting`` tech from Blizzard that powers Combat Mode's *Reticle Targeting* functionality works.
@@ -105,3 +85,23 @@
 > ﻿[ConsolePort Combat Mode Crosshair](https://www.curseforge.com/wow/addons/consoleport-combat-mode-crosshair)
 > 
 > *Note: It requires ConsolePort to work. And don't use it in conjunction with Combat Mode.*
+
+
+## **:question: I'd like to modify the addon to do X/Y/Z. Any tips on how to get started?**
+
+> You can start by cloning [Combat Mode's repo from GitHub](https://github.com/djsmithdev/combatmode). 
+> I made sure the code is well structured with relevant comments to help out anyone wanting to modify the addon.
+> It's already setup with proper linting rules for WoW's version of Lua and *Ketho's WoW API* extension, which should power your VSCode's intelliSense with autocompletion and links to Warcraft Wiki.
+> 
+> :technologist: And here are a few links that should be enough documentation to get you started:
+> 
+> [Lua - Getting Started](https://www.lua.org/pil/1.html)
+> [Create a WoW AddOn in 15 Minutes](https://warcraft.wiki.gg/index.php?title=Create_a_WoW_AddOn_in_15_Minutes)
+> [Ace3 AddOn Framework](https://www.wowace.com/projects/ace3/pages/getting-started)
+> [WoW API](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API)
+> [CVars](https://warcraft.wiki.gg/wiki/Console_variables)
+> [API Search](https://www.townlong-yak.com/framexml/live)
+> [Atlas Info](https://www.townlong-yak.com/framexml/live/Helix/AtlasInfo.lua#468)
+> [Interface ripped code](https://github.com/tomrus88/BlizzardInterfaceCode/tree/master/Interface/AddOns)
+> 
+> *Note: if you worked on an interesting feature and believe other users would benefit from it, feel free to open a Pull Request to our [repo on GitHub](https://github.com/djsmithdev/combatmode) and I'd be more than happy to bake it into the official version of Combat Mode.*
