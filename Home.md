@@ -1,6 +1,6 @@
 # FREQUENTLY ASKED QUESTIONS
 
-## **:question:Is it possible to reset the cursor to the center of the screen when unlocking?**
+## **Is it possible to reset the cursor to the center of the screen when unlocking?**
  
 > :bug: Resetting the cursor to the center of the screen when disabling Mouse Look isn't possible at this moment due to a [bug on Blizzard's end introduced in patch 10.2](https://github.com/Stanzilla/WoWUIBugs/issues/504#issuecomment-2292409070). 
 > Until they fix it, that feature will remain disabled to avoid the intense motion sickness it causes.
@@ -11,7 +11,7 @@
 > https://github.com/Stanzilla/WoWUIBugs/issues/504
 
 
-## **:question: I uninstalled the addon but now my camera/targeting is all weird. What do I do?**
+## **I uninstalled the addon but now my camera/targeting is all weird. What do I do?**
 > Install the addon again, load into the game and run the following command in chat:
 > ``/undocm``
 > This command will, in order of execution:
@@ -24,7 +24,7 @@
 > 
 > <img width="424" height="248" alt="image" src="https://github.com/user-attachments/assets/005f3af6-a2fd-4c02-accc-b41f4a5b4478" />
 
-## **:question: I'm having some trouble w/ interrupts. How do you prioritize specific mobs in a big pull when they're stacked?**
+## **I'm having some trouble w/ interrupts. How do you prioritize specific mobs in a big pull when they're stacked?**
 
 > Unfortunately, that is a limitation of how the ``Soft-targeting`` tech from Blizzard that powers Combat Mode's *Reticle Targeting* functionality works.
 > 
@@ -73,7 +73,7 @@
 > ```
 
 
-## **:question: Can I use Combat Mode with ConsolePort?**
+## **Can I use Combat Mode with ConsolePort?**
 
 > Due to differences in how Combat Mode and ConsolePort interact with the game and its APIs, I can't feasibly make them compatible. 
 > BUT what I can do is make a standalone plugin designed specifically for ConsolePort users that provides some of the functionality from Combat Mode, like the dynamic crosshair.
@@ -84,7 +84,7 @@
 > *Note: It requires ConsolePort to work. And don't use it in conjunction with Combat Mode.*
 
 
-## **:question: I'd like to modify the addon to do X/Y/Z. Any tips on how to get started?**
+## **I'd like to modify the addon to do X/Y/Z. Any tips on how to get started?**
 
 > You can start by cloning [Combat Mode's repo from GitHub](https://github.com/djsmithdev/combatmode). 
 > I made sure the code is well structured with relevant comments to help out anyone wanting to modify the addon.
